@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# install.sh - Install hostmand (like netconfd)
+# Usage: sudo bash install.sh
+# Installs to /opt/hostmand, symlink /usr/local/bin/hostmand,
+# installs /etc/systemd/system/hostmand.service
 
 set -e
 
@@ -97,3 +101,8 @@ echo ""
 echo "Done."
 echo "Edit: ${INSTALL_DIR}/.env and ${INSTALL_DIR}/inventory.csv"
 echo ""
+echo "Next (manual):"
+echo "  sudo systemctl enable --now hostmand"
+echo "  sudo systemctl status hostmand"
+echo "  sudo journalctl -u hostmand -f"
+echo "  hostmand status"

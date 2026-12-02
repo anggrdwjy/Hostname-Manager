@@ -1,4 +1,4 @@
 hostname,ip,type,port
-server1,192.168.1.10,server,22,
-router1,192.168.1.1,router,22,
-switch1,192.168.1.2,switch,22,
+server1,192.168.1.10,server,22
+router1,192.168.1.1,router,22
+switch1,192.168.1.2,switch,22
