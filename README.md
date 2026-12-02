@@ -1,6 +1,6 @@
 ## hostmand — Hostname Manager
 
-Manage `hostname,ip,type,port` inventory. Backup `inventory.csv` manually or continuously as a daemon (background / systemd). Recommended: create a new VM for backing up all system configs.
+Manage `hostname,ip,type,port` inventory. Backup `inventory.csv` manually or continuously as a daemon (background / systemd).
 
 
 ## First Setup
