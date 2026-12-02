@@ -136,11 +136,14 @@ list_hosts() {
     echo "No hosts yet."
     return 0
   fi
+  echo "-------------------------------------------------------"
   printf "%-20s %-15s %-12s %s\n" "HOSTNAME" "IP" "TYPE" "PORT"
+  echo "-------------------------------------------------------"
   tail -n +2 "${INVENTORY_FILE}" | while IFS=, read -r hostname ip type port; do
     [[ -z "${hostname}" ]] && continue
     printf "%-20s %-15s %-12s %s\n" "${hostname}" "${ip}" "${type}" "${port}"
   done
+  echo "-------------------------------------------------------"
 }
 
 # Add host: hostmand add <ip> <port> <hostname> [type]
