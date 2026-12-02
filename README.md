@@ -17,14 +17,12 @@ sudo systemctl status hostmand
 sudo journalctl -u hostmand -f
 ```
 
-Stop / restart via systemd:
+stop / restart via systemd:
 
 ```
 sudo systemctl stop hostmand
 sudo systemctl restart hostmand
 ```
-
-> Do not run `hostmand start` and systemd at the same time — they will both try to back up. Pick one.
 
 ## CLI
 
@@ -80,17 +78,15 @@ router1,192.168.1.1,router,22
 switch1,192.168.1.2,switch,22
 ```
 
-Supported `type`: `server`, `router`, `switch`. Default `server`.
+supported `type`: `server`, `router`, `switch`. Default `server`.
 
 - `hostname` unique, `ip` unique.
 - `port` number, default `22`.
-- Only 4 columns: `hostname,ip,type,port`. No `user` / `description` / `bastion` columns.
 
 ## Output
 
 ```
 backups/hosts-20261202-143000-manual.csv
-backups/hosts-20261202-143000-daemon.csv
 logs/hostmand.log
 ```
 
