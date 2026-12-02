@@ -1,8 +1,4 @@
 #!/usr/bin/env bash
-# install.sh - Install hostmand (like netconfd)
-# Usage: sudo bash install.sh
-# Installs to /opt/hostmand, symlink /usr/local/bin/hostmand,
-# installs /etc/systemd/system/hostmand.service
 
 set -e
 
